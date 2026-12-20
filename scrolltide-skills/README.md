@@ -14,7 +14,16 @@ The five Scrolltide house-style build skills, packaged as a plugin. Each skill c
 All five are agent-invoked (their descriptions trigger them). Namespaced as
 `scrolltide-skills:<skill>`.
 
-`scrolltide-shaders` points at `resources/radiant/` in the Scrolltide project root, so that skill
-assumes this plugin is used inside the Scrolltide project.
+`scrolltide-shaders` points at `resources/radiant/` in the Scrolltide project root, which this plugin
+does not include, so that skill assumes it is used inside the Scrolltide project.
 
-Part of the `web-design` marketplace in `.claude/plugins/`.
+## Install
+
+Part of the `realguycrimson` marketplace. In a terminal:
+
+```sh
+claude plugin marketplace add realGuyCrimson/plugins
+claude plugin install scrolltide-skills@realguycrimson
+```
+
+Restart Claude Code after installing.

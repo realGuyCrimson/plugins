@@ -2,11 +2,11 @@
 
 A Claude Code plugin of 40 design-engineering skills: motion, interface polish, layout, color,
 typography, accessibility, review and taste extraction. They are the work of three designers,
-copied verbatim and packaged so one project can install all of them in one step.
+copied verbatim and packaged so you can install all of them in one step.
 
 ## What it is
 
-`ui-ux-skills` is a Claude Code plugin in the project's `web-design` marketplace (`.claude/plugins/`). The plugin ships one `skills/` tree,
+`ui-ux-skills` is a Claude Code plugin in the `realguycrimson` marketplace. The plugin ships one `skills/` tree,
 so every skill is available as `ui-ux-skills:<name>` (and usually as `/<name>`).
 
 Skills come in two invocation modes:
@@ -18,11 +18,11 @@ Skills come in two invocation modes:
 
 ## Install
 
-From the project root:
+In a terminal:
 
 ```sh
-claude plugin marketplace add ./.claude/plugins --scope project
-claude plugin install ui-ux-skills@realguycrimson --scope project
+claude plugin marketplace add realGuyCrimson/plugins
+claude plugin install ui-ux-skills@realguycrimson
 ```
 
 Restart Claude Code after installing.
