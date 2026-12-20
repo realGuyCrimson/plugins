@@ -1,0 +1,86 @@
+[project]
+name = "browser-use"
+description = "Open-source browser agent for AI agents (local-only fork shipped with the use-browser plugin)"
+authors = [{ name = "Gregor Zunic" }]
+version = "0.13.13+local"
+requires-python = ">=3.11,<4.0"
+license = "MIT"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "aiohttp==3.14.3",
+    "anyio==4.12.1",
+    "bubus==1.5.6",
+    "google-api-core==2.29.0",
+    "httpx==0.28.1",
+    "psutil==7.2.2",
+    "pydantic==2.13.5",
+    "pydantic-settings==2.15.0",
+    "pyobjc==12.1; platform_system == 'darwin'",
+    "python-dotenv==1.2.2",
+    "requests==2.33.0",
+    "screeninfo==0.8.1; platform_system != 'darwin'",
+    "typing-extensions==4.15.0",
+    "uuid7==0.1.0",
+    "google-genai==1.65.0",
+    "openai>=2.26.0,<4.0.0",
+    "anthropic>=0.76.0,<2.0.0",
+    "groq==1.0.0",
+    "ollama==0.6.1",
+    "google-api-python-client==2.188.0",
+    "google-auth==2.48.0",
+    "google-auth-oauthlib==1.2.4",
+    "mcp==2.1.1",
+    "pypdf==6.16.2",
+    "reportlab==4.4.9",
+    "cdp-use==1.4.5",
+    "pyotp==2.9.0",
+    "pillow==12.3.0",
+    "cloudpickle==3.1.2",
+    "markdownify==1.2.2",
+    "python-docx==1.2.0",
+]
+# google-api-core: Google LLM APIs. pyobjc/screeninfo: screen size detection.
+# markdownify: page text extraction for the LLM. mcp: MCPClient for external MCP tools.
+
+[project.optional-dependencies]
+# browser_use.beta.Agent needs the Rust terminal runtime (or BROWSER_USE_TERMINAL_BINARY)
+core = [
+    "browser-use-core==0.13.3; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "browser-use-core==0.13.3; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "browser-use-core==0.13.3; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "browser-use-core==0.13.3; sys_platform == 'linux' and platform_machine == 'aarch64'",
+    "browser-use-core==0.13.3; sys_platform == 'win32' and (platform_machine == 'AMD64' or platform_machine == 'x86_64')",
+]
+aws = ["boto3==1.42.37"]
+oci = ["oci==2.166.0"]
+video = ["imageio[ffmpeg]==2.37.2", "numpy==2.4.1"]
+all = ["browser-use[aws,oci,video]"]
+
+[build-system]
+requires = ["hatchling==1.32.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = [
+    "browser_use/**/*.py",
+    "browser_use/agent/system_prompts/*.md",
+    "browser_use/py.typed",
+    "browser_use/dom/**/*.js",
+]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["ASYNC", "E", "F", "FAST", "I", "PLE"]
+ignore = ["ASYNC109", "E101", "E402", "E501", "F841", "E731", "W291"]
+
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "tab"
+line-ending = "lf"
+docstring-code-format = true
+docstring-code-line-length = 140

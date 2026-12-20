@@ -1,0 +1,20 @@
+{
+  "name": "use-browser",
+  "interface": {
+    "displayName": "Marketplace for the local-only use-browser plugin."
+  },
+  "plugins": [
+    {
+      "name": "use-browser",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

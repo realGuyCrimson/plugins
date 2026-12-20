@@ -1,0 +1,32 @@
+{
+  "name": "engineering-skills",
+  "description": "Marketplace for the engineering-skills plugin.",
+  "owner": {
+    "name": "realGuyCrimson"
+  },
+  "plugins": [
+    {
+      "name": "engineering-skills",
+      "displayName": "Engineering Skills",
+      "source": "./",
+      "description": "30 portable engineering skills for coding agents: design, debugging, review, TDD, verification, research, docs, and retrospectives. One shared skills/ tree for Claude Code, OpenCode 2.x and Antigravity.",
+      "author": {
+        "name": "realGuyCrimson"
+      },
+      "license": "MIT",
+      "keywords": [
+        "engineering",
+        "skills",
+        "workflow",
+        "tdd",
+        "debugging",
+        "review",
+        "verification",
+        "research",
+        "documentation",
+        "agents"
+      ],
+      "category": "engineering"
+    }
+  ]
+}

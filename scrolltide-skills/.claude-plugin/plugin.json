@@ -1,0 +1,9 @@
+{
+  "name": "scrolltide-skills",
+  "displayName": "Scrolltide Skills",
+  "version": "1.0.0",
+  "description": "Five Scrolltide house-style build skills: scroll-driven sites, interactive components, page sections, WebGL2 shader backgrounds and data-driven app screens.",
+  "author": {
+    "name": "realGuyCrimson"
+  }
+}

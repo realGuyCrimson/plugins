@@ -1,0 +1,9 @@
+{
+  "name": "engineering-skills",
+  "version": "1.0.0",
+  "description": "30 portable engineering skills for coding agents: design, debugging, review, TDD, verification, research, docs, and retrospectives. One shared skills/ tree for Claude Code, OpenCode 2.x and Antigravity.",
+  "author": {
+    "name": "realGuyCrimson"
+  },
+  "license": "MIT"
+}

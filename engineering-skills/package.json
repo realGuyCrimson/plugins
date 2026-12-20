@@ -1,0 +1,13 @@
+{
+  "name": "engineering-skills",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.4.5",
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "realguycrimson",
+  "description": "Plugins by realGuyCrimson.",
+  "owner": { "name": "realGuyCrimson" },
+  "plugins": [
+    {
+      "name": "use-browser",
+      "displayName": "Use Browser",
+      "source": "./use-browser",
+      "description": "Local-only browser automation: drive your real Chrome over CDP, build browser_use agents, reuse site playbooks.",
+      "author": { "name": "realGuyCrimson" },
+      "category": "automation"
+    },
+    {
+      "name": "engineering-skills",
+      "displayName": "Engineering Skills",
+      "source": "./engineering-skills",
+      "description": "Portable engineering skills for coding agents: design, debugging, review, research, docs and retrospectives.",
+      "author": { "name": "realGuyCrimson" },
+      "category": "engineering"
+    },
+    {
+      "name": "ui-ux-skills",
+      "displayName": "UI/UX Skills",
+      "source": "./ui-ux-skills",
+      "description": "Design-engineering skills (motion, polish, interface craft, taste extraction) from Emil Kowalski, Jakub Krehel and ibelick.",
+      "author": { "name": "realGuyCrimson" },
+      "category": "design"
+    },
+    {
+      "name": "scrolltide-skills",
+      "displayName": "Scrolltide Skills",
+      "source": "./scrolltide-skills",
+      "description": "Scrolltide house-style build skills: scroll-driven sites, components, sections, WebGL2 shaders and app screens.",
+      "author": { "name": "realGuyCrimson" },
+      "category": "design"
+    }
+  ]
+}

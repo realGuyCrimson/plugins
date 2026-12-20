@@ -1,0 +1,4 @@
+interface:
+  display_name: "Browser Use"
+policy:
+  allow_implicit_invocation: true

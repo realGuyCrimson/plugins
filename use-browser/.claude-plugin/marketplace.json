@@ -1,0 +1,31 @@
+{
+  "name": "use-browser",
+  "description": "Marketplace for the local-only use-browser plugin.",
+  "owner": {
+    "name": "realGuyCrimson"
+  },
+  "plugins": [
+    {
+      "name": "use-browser",
+      "displayName": "Use Browser",
+      "source": "./",
+      "description": "Local-only browser automation for agents: drive the user's real Chrome over CDP with the bundled browser-harness CLI or MCP server, build LLM browser agents with the bundled browser_use library, and reuse 140+ site playbooks. No cloud, no telemetry.",
+      "author": {
+        "name": "realGuyCrimson"
+      },
+      "license": "MIT",
+      "keywords": [
+        "browser",
+        "automation",
+        "cdp",
+        "chrome",
+        "scraping",
+        "agents",
+        "browser-use",
+        "browser-harness",
+        "mcp"
+      ],
+      "category": "automation"
+    }
+  ]
+}

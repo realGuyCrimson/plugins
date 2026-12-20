@@ -1,0 +1,6 @@
+{
+  "author": "realGuyCrimson",
+  "description": "Local-only browser automation for agents: drive the user's real Chrome over CDP with the bundled browser-harness CLI or MCP server, build LLM browser agents with the bundled browser_use library, and reuse 140+ site playbooks. No cloud, no telemetry.",
+  "name": "use-browser",
+  "version": "1.1.0"
+}
